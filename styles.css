@@ -58,9 +58,7 @@ h2{font-size:clamp(36px,4.4vw,61px)}
 .note-label{color:#4b6249;margin-bottom:9px}
 .project-note h4{font-size:22px;letter-spacing:-.035em;line-height:1.2;margin-bottom:10px}
 .project-note p{color:#435642;font-size:15px}
-.metric{display:flex;align-items:center;gap:12px;margin:18px 0 7px;border-top:1px solid #c4d1ba;padding-top:15px}
-.metric strong{font-family:var(--serif);font-size:38px;line-height:1;font-weight:400;letter-spacing:-.06em}
-.metric span,.project-note .note-small{font-size:12px;line-height:1.45}
+.project-note .note-small{font-size:12px;line-height:1.45;margin-top:12px}
 .skill-grid,.background-grid{display:grid;gap:15px}
 .skill-grid{grid-template-columns:repeat(3,1fr)}
 .skill-grid article,.education-card,.achievement-card{padding:22px;border:1px solid var(--line);border-radius:15px;background:var(--white)}
